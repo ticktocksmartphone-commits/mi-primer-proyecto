@@ -1,0 +1,53 @@
+<!-- All-in-One LDM Planner.html -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Covenant Colors Studio - LDM Planner Design System</title>
+    
+    <!-- Fuentes -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+
+    <!-- React & Babel Standalone -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/react/18.2.0/umd/react.production.min.js" integrity="sha512-8Q6Y9XnTbOE+JNwrBQw09H8v8WoCqLgTKzKCqWxMkNlR3jZjzP8yY7U0EoGwv6fKzV0bXm9tQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/react-dom/18.2.0/umd/react-dom.production.min.js" integrity="sha512-MOCpqoRoisCTwJ8vQQiciZv0qcpROCidek3GTFS6KTk2+y7munJIlKCVkFCYY+p3ErYFXCjmFjnfTTRSC1OHWQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/babel-standalone/7.23.5/babel.min.js" integrity="sha512-rdUaYaY4y2DpVl5mH0O+5lXwdK+6XZ0h+1r9v5uJ/j7gJ0c3s0vXyQ+vXJqGw+fUy1qjGvqH7dA==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { background: #e8e4dc; font-family: 'Inter', sans-serif; padding: 40px; display: flex; flex-direction: column; align-items: center; gap: 60px; }
+        
+        /* Canvas Container Styles */
+        .canvas-section { width: 100%; max-width: 1200px; display: flex; flex-direction: column; gap: 20px; }
+        .section-title { font-family: 'Playfair Display', serif; font-size: 24px; color: #2D2A26; margin-bottom: 10px; border-bottom: 1px solid #ccc; padding-bottom: 10px; }
+        .artboard-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(540px, 1fr)); gap: 30px; justify-items: center; }
+        
+        /* Page Wrapper for Screen Display */
+        .page-wrapper { 
+            width: 1080px; height: 810px; 
+            transform-origin: top left; 
+            transform: scale(0.5); 
+            margin-bottom: -405px; /* Compensate scale */
+            margin-right: -540px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            position: relative;
+            overflow: hidden;
+            background: #FDFBF7;
+        }
+
+        /* Mockup Specific Scaling */
+        .mockup-wrapper {
+            width: 2000px; height: 1500px;
+            transform-origin: top left;
+            transform: scale(0.35);
+            margin-bottom: -975px;
+            margin-right: -1300px;
+            box-shadow: 0 20px 50px rgba(0,0,0,0.15);
+            background: #FDFBF7;
+            position: relative;
+            overflow: hidden;
+        }
+
